@@ -1,0 +1,37 @@
+.row{
+    display: flex;
+    align-items: center;
+    justify-self: space-between;
+    padding: 6px 10px;
+    border-radius: 6px;
+    background-color: #f3f4f6;
+
+}
+
+:global(html.dark) .row {
+  background-color: #2b2b2b;
+}
+
+.left{ 
+    display:flex;
+    align-items: center;
+    gap: 8px;
+
+}
+
+.text{ 
+    font-size: 0.95rem;
+}
+
+.completed{
+    text-decoration: line-through;
+    opacity:0.6;
+}
+
+.prioritySelect{
+    padding: 4px 6px;
+    border-radius: 4px;
+    border:1px solid #ccc;
+    font-size:0.85rem;
+    
+}
